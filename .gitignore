@@ -1,0 +1,15 @@
+# Local database (accounts and messages)
+*.sqlite3
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Editor
+.vscode/
+.idea/
