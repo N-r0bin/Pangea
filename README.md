@@ -1,6 +1,6 @@
 # Pangea: Multilingual Web Chat
 
-A web chat where people can read the conversation in their own language. Team project for COMP202 Software Engineering.
+A web chat where people can read the conversation in their own language. Team project for COMP202 Software Engineering course.
 
 ## Features
 
