@@ -1,6 +1,6 @@
 # Pangea: Multilingual Web Chat
 
-A web chat where people can read the conversation in their own language. Built in 2022 as the team project for COMP202 Software Engineering, with Noha Ali as team leader.
+A web chat where people can read the conversation in their own language. Team project for COMP202 Software Engineering.
 
 ## Features
 
